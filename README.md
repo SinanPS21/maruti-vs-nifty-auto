@@ -42,7 +42,9 @@ this drawdown and does not explain it.
 - `charts/chart4_drawdown.png` — Drawdown comparison
 
 ## How to run
-pip install yfinance pandas numpy matplotlib
-python pull_data.py
-python analysis.py
-python make_charts.py
+```bash
+   pip install yfinance pandas numpy matplotlib
+   python pull_data.py
+   python analysis.py
+   python make_charts.py
+```
