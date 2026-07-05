@@ -30,16 +30,20 @@ sector sensitivity. The gap is explained by a persistent negative daily
 idiosyncratic return of -0.27%, confirmed via split-window check (negative
 in both halves independently: -0.32% and -0.23%).
 
+![Maruti vs Nifty Auto indexed comparison](charts/chart2_indexed_comparison.png)
+
+![Drawdown comparison](charts/chart4_drawdown.png)
+
 Contributing context (reported, not proven causal): cautious Q4 FY26
 guidance, a rating downgrade in early March 2026, delayed EV launch,
 SUV market share loss. Note: the April 2026 US tariff announcement postdates
 this drawdown and does not explain it.
 
 ## Charts
-- `charts/chart1_price_ma.png` — Price with moving averages
-- `charts/chart2_indexed_comparison.png` — Indexed comparison
-- `charts/chart3_volatility.png` — Rolling volatility
-- `charts/chart4_drawdown.png` — Drawdown comparison
+![Price with moving averages](charts/chart1_price_ma.png)
+![Rolling volatility](charts/chart3_volatility.png)
+
+Indexed comparison and drawdown charts are shown above alongside the findings they support.
 
 ## How to run
 ```bash
